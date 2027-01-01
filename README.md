@@ -1,6 +1,6 @@
-# p6m7g8-actions/cdk-build
+# p6m7g8-actions/p6-cdk-build
 
-- [p6m7g8-actions/cdk-build](#p6m7g8-actionscdk-build)
+- [p6m7g8-actions/p6-cdk-build](#p6m7g8-actionsp6-cdk-build)
   - [Usage](#usage)
 
 ## Usage
